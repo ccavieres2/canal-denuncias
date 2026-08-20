@@ -1,0 +1,9 @@
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Stray process/log artifacts from local dev sessions
+*.log
+*pid.txt
